@@ -62,12 +62,12 @@ It is possible to disable the feature only for a specific view controller.
 class NoSwipeVC: UIViewController {
     override func viewDidAppear(_ animated: Bool) {
         super.viewDidAppear(animated)
-        navigationController?.swipeToDismiss?.isEnabled = false
+        swipeToDismiss?.isEnabled = false
     }
 
     override func viewDidDisappear(_ animated: Bool) {
         super.viewDidDisappear(animated)
-        navigationController?.swipeToDismiss?.isEnabled = true
+        swipeToDismiss?.isEnabled = true
     }
 }
 ```
