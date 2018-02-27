@@ -30,7 +30,7 @@ class NoSwipeVC: UIViewController {
 }
 ```
 
-### Manually setting
+### Manually set up
 
 Notes: when you use `AutoSwipeBack.framework`, these are unnecessary.
 
@@ -72,24 +72,7 @@ class NoSwipeVC: UIViewController {
 }
 ```
 
-It also works on scroll view.
-
-```swift
-class ScrollVC: UIViewController, UIScrollViewDelegate {
-    @IBOutlet private var scrollView: UIScrollView!
-    
-    override func viewDidLoad() {
-        super.viewDidLoad()
-        scrollView.delegate = self
-        swipeToDismiss?.setScrollViews([scrollView])
-        
-        // in case of presenting a navigationController
-        // navigationController?.swipeToDismiss?.setScrollViews([scrollView])
-    }
-}
-```
-
-### Manually setting
+### Manually set up
 
 Notes: when you use `AutoSwipeToDismiss.framework`, these are unnecessary.
 
